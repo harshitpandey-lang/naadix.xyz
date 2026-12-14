@@ -53,8 +53,8 @@ article details[open] summary:after{content:'−'}
 #research h3{margin:0}
 #research p{margin-bottom:0}
 #mentor{justify-content:start;gap:6%}
-.portrait{overflow:hidden;width:25%;aspect-ratio:1;border-radius:50%;flex:none}
-.portrait img{width:260%;transform:translate(-62%,-5%)}
+.portrait{overflow:hidden;width:32%;aspect-ratio:1;border-radius:24px;flex:none}
+
 #mentor a,article a{text-decoration:underline;text-underline-offset:5px;font-weight:bold}
 footer{padding:34px 0 105px}
 .contact{position:fixed;bottom:22px;right:4%;z-index:2}
@@ -67,7 +67,7 @@ body{font-size:16px}header{height:66px}header>a{font-size:19px}nav{font-size:13p
 h1{font-size:13vw;margin:12px 0}.stage{width:min(100%,390px);margin:32px auto 0}
 section{padding:56px 0}.cards{grid-template-columns:1fr;gap:44px}.rail{font-size:19px}
 .belt{padding:17px 5%}#research a{display:block}#research h3{margin-top:10px;font-size:24px}#research a:after{font-size:18px}
-.portrait{width:55%;margin-bottom:24px}.contact summary{padding:11px 20px}
+.portrait{width:min(100%,350px);margin-bottom:24px}.contact summary{padding:11px 20px}
 }
 .belt button{order:-1} .belt{justify-content:flex-start} .window{flex:1}
 #mentor{padding-bottom:52px}
@@ -85,17 +85,17 @@ section{padding:56px 0}.cards{grid-template-columns:1fr;gap:44px}.rail{font-size
 #sessions h3{margin:8px 0 12px;font-size:25px;line-height:1.1}
 #sessions p{font-size:16px;margin:0}
 #sessions a{font-weight:bold;text-decoration:underline;text-underline-offset:5px}
-.cover{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/9;overflow:hidden;border:0;border-radius:0;margin-bottom:18px;cursor:zoom-in;background:var(--sun)}
+.cover{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/2;overflow:hidden;border:0;border-radius:0;margin-bottom:18px;cursor:zoom-in;background:var(--sun)}
 .cover:focus-visible{outline:4px solid var(--ink);outline-offset:-5px}
 .cover:after{content:'+';position:absolute;right:12px;bottom:12px;background:#211810dc;border-radius:50%;width:34px;font:24px/34px Arial}
 .cover img{height:100%;object-fit:cover}
-.cover img[src="robot.webp"],.cover img[src="car.webp"]{object-fit:contain;background:#ffce57}
-.cover img[src="car.webp"]{background:#b9d9ed}
-dialog{padding:0;width:min(92vw,840px);overflow:auto;max-height:90dvh}
+.cover img[src="genius-labs.webp"]{object-position:center 19%}
+.cover img[src="arduino-workshop.webp"]{object-position:center 75%}
+dialog{padding:0;width:min(94vw,1080px);overflow:auto;max-height:90dvh}
 dialog::backdrop{background:#160f0cc9}
 dialog form{position:absolute;right:12px;top:12px}
 .enlarged{background:var(--paper)}
-.enlarged img{max-height:58dvh;object-fit:contain}
+.enlarged img{max-height:66dvh;object-fit:contain}
 .caption{padding:24px}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:1050px){#sessions ol{grid-auto-columns:calc(50% - 10px)}}
