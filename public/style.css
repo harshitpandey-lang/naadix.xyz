@@ -70,3 +70,18 @@ section{padding:56px 0}.cards{grid-template-columns:1fr;gap:44px}.rail{font-size
 .portrait{width:55%;margin-bottom:24px}.contact summary{padding:11px 20px}
 }
 .belt button{order:-1} .belt{justify-content:flex-start} .window{flex:1}
+#mentor{padding-bottom:52px}
+#sessions{padding-top:35px}
+#sessions ol{list-style:none;margin:36px 0 26px;padding:0;counter-reset:session}
+#sessions li{display:grid;grid-template-columns:54px 2fr 3fr;align-items:start;gap:3%;padding:29px 0;border-top:1px solid var(--line);counter-increment:session}
+#sessions li:before{content:counter(session,decimal-leading-zero);background:var(--sun);border-radius:50%;text-align:center;font:700 16px/50px monospace;width:50px}
+#sessions small{color:#86330c}
+#sessions h3{margin:6px 0 0;line-height:1.13}
+#sessions p{margin:0}
+#sessions a{font-weight:bold;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){
+  #sessions li{grid-template-columns:36px 1fr;gap:12px}
+  #sessions li:before{width:36px;font:700 13px/36px monospace}
+  #sessions h3{font-size:23px}
+  #sessions p{grid-column:2}
+}
