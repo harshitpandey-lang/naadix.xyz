@@ -31,3 +31,36 @@ document.addEventListener('keydown',e=>{
     contact.querySelector('summary').focus()
   }
 })
+
+const gallery=document.querySelector('#sessions ol')
+const controls=document.querySelector('.controls')
+const [back,forward]=controls.querySelectorAll('button')
+const viewer=document.querySelector('dialog')
+controls.hidden=false
+function updateControls(){
+  back.disabled=gallery.scrollLeft<2
+  forward.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2
+}
+function step(direction){
+  const [first,second]=gallery.children
+  gallery.scrollBy({left:direction*(second.offsetLeft-first.offsetLeft),behavior:motion.matches?'instant':'smooth'})
+}
+back.onclick=()=>step(-1)
+forward.onclick=()=>step(1)
+gallery.addEventListener('scroll',updateControls)
+new ResizeObserver(updateControls).observe(gallery)
+for(const card of gallery.children){
+  const cover=card.querySelector('.cover')
+  cover.setAttribute('aria-label','View '+card.querySelector('h3').textContent)
+  cover.onclick=()=>{
+    viewer.querySelector('.enlarged').replaceChildren(cover.querySelector('img').cloneNode())
+    for(const tag of ['small','h3','p']){
+      viewer.querySelector(tag).textContent=card.querySelector(tag).textContent
+    }
+    viewer.showModal()
+    viewer.scrollTop=0
+  }
+}
+viewer.onclick=e=>{
+  if(e.target===viewer)viewer.close()
+}

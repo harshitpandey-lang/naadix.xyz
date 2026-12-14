@@ -50,24 +50,33 @@
 <section id="sessions" aria-labelledby="sessions-title">
   <small>In the classroom</small>
   <h2 id="sessions-title">Featured workshops &amp; talks</h2>
-  <ol>
+  <div class="controls" hidden>
+    <button aria-label="Previous workshops">←</button>
+    <button aria-label="Next workshops">→</button>
+  </div>
+  <ol tabindex="0" aria-label="Workshop gallery">
     <li>
+      <button class="cover" aria-haspopup="dialog"><img src="vision.svg" alt=""></button>
       <div><small>JIIT · Techtonic 2.0</small><h3>Physical and edge AI</h3></div>
       <p>On day three of Techtonic 2.0, Harshit introduced the Arduino UNO Q and demonstrated how a camera can detect a face in a live video feed.</p>
     </li>
     <li>
+      <button class="cover" aria-haspopup="dialog"><img src="learning.svg" alt=""></button>
       <div><small>Genius Labs</small><h3>Coding, AI and machine learning</h3></div>
       <p>Using the SignBridge AI project, Harshit showed students how a program that follows written instructions differs from a model that learns from examples.</p>
     </li>
     <li>
+      <button class="cover" aria-haspopup="dialog"><img src="robot.webp" alt=""></button>
       <div><small>JIIT · CICR</small><h3>Welcome to CICR</h3></div>
       <p>New students explored the club’s work in robotics, connected devices and 3D printing, and learned how to join a project team.</p>
     </li>
     <li>
+      <button class="cover" aria-haspopup="dialog"><img src="car.webp" alt=""></button>
       <div><small>CICR</small><h3>Robotics with Arduino</h3></div>
       <p>First-year students and volunteers learned the basics of robotics and how to write instructions for an Arduino board.</p>
     </li>
     <li>
+      <button class="cover" aria-haspopup="dialog"><img src="network.svg" alt=""></button>
       <div><small>Multiverse · December 2025</small><h3>AI in everyday life</h3></div>
       <p>Harshit introduced students to artificial intelligence through examples of how people use it outside the classroom.</p>
     </li>
@@ -75,6 +84,11 @@
   <a href="https://www.linkedin.com/in/harshit-pandey-digital/">See Harshit’s Featured posts on LinkedIn <b aria-hidden="true"></b></a>
 </section>
 </main>
+<dialog aria-labelledby="workshop-title">
+  <form method="dialog"><button aria-label="Close workshop">×</button></form>
+  <div class="enlarged"></div>
+  <div class="caption"><small></small><h3 id="workshop-title"></h3><p></p></div>
+</dialog>
 <footer>NaadiX　 /　 Robotics education</footer>
 <details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details>
 </html>
