@@ -6,7 +6,7 @@ for(let n=0;n<3;n++){
 }
 const bot=document.querySelector('.bot')
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
-const pause=document.querySelector('button')
+const pause=document.querySelector('.belt button')
 function setPaused(value){
   document.body.classList.toggle('paused',value)
   pause.textContent=value?'▶':'Ⅱ'
@@ -23,15 +23,6 @@ document.addEventListener('pointermove',e=>{
   bot.style.setProperty('--x',x/scale*78+'%')
   bot.style.setProperty('--y',y/scale*36+'%')
 })
-const contact=document.querySelector('.contact')
-document.addEventListener('click',e=>{if(!contact.contains(e.target))contact.open=false})
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&contact.open){
-    contact.open=false
-    contact.querySelector('summary').focus()
-  }
-})
-
 const gallery=document.querySelector('#sessions ol')
 const controls=document.querySelector('.controls')
 const [back,forward]=controls.querySelectorAll('button')
@@ -64,3 +55,13 @@ for(const card of gallery.children){
 viewer.onclick=e=>{
   if(e.target===viewer)viewer.close()
 }
+const filters=document.querySelector('.filters')
+const cards=document.querySelector('.cards')
+filters.hidden=false
+Array.from(filters.children).forEach((button,index)=>{
+  button.onclick=()=>{
+    for(const option of filters.children) option.setAttribute('aria-pressed',String(option===button))
+    cards.classList.toggle('single',index!==0)
+    Array.from(cards.children).forEach((card,i)=>{card.hidden=index!==0 && i!==index-1})
+  }
+})

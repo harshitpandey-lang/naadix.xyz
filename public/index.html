@@ -13,25 +13,37 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="robot.webp">
 <link rel="stylesheet" href="style.css">
+<script defer src="contact.js"></script>
 <script defer src="motion.js"></script>
-<header><a href="#">NaadiX</a><nav><a href="#courses">Courses</a><a href="#research">For parents</a><a href="#mentor">Mentor</a></nav></header>
+<div class="notice">Hands-on robotics for classes 5–10 <a href="#sessions">See our workshops →</a></div>
+<header><a href="#">NaadiX</a><nav><a href="#courses">Courses</a><a href="#mentor">Mentor</a><a href="#research">For parents</a><a href="#faq">FAQs</a></nav><details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details></header>
 <main>
 <section class="hero">
-<div><small>Robotics for classes 5–10</small>
-<h1>Teach a robot<br>to <em>think.</em></h1>
+<div><small>Learn with Harshit Pandey</small>
+<h1>Build robots.<br><em>Learn to code.</em></h1>
 <p>Wire a sensor, write a few lines of code and watch a machine respond. Kids learn how each part works by building it themselves.</p>
-<a class="cta" href="#courses">Explore courses　↓</a></div>
+<a class="cta" href="#courses">Explore courses ↓</a><a class="secondary" href="#mentor">Meet the mentor</a></div>
 <div class="stage"><div class="bot"><img src="robot.webp" alt="White and orange desktop robot with responsive eyes" width="960" height="960"><i></i><i></i></div></div>
 </section>
 <div class="belt"><strong>Build with</strong><div class="window"><div class="rail"><div><span>Arduino</span><span>Raspberry Pi</span><span>Python</span><span>micro:bit</span><span>ESP32</span></div></div></div><button aria-label="Pause animation">Ⅱ</button></div>
 <section id="courses">
-<small>Course guide</small><h2>What will your child build?</h2>
-<p>Compare earlier NaadiX syllabi by class. Ask Harshit about the current lesson plan and kit before enrolling.</p>
-<div class="cards">
-<article><img src="bit.webp" alt="micro:bit displaying an LED heart"><small>Classes 5–6</small><h3>First circuits</h3><p>Turn a button press into a pattern of lights using blocks of code.</p><details><summary>View syllabus</summary><ol><li>Basic circuits and electronics</li><li>Block coding on micro:bit</li><li>Reading simple sensors</li><li>Experiments with inputs and outputs</li></ol><a href="https://wa.me/917392863010?text=Please%20share%20the%20classes%205-6%20syllabus">Ask about classes 5–6 <b aria-hidden="true"></b></a></details></article>
-<article><img src="car.webp" alt="Wheeled robot with an ultrasonic sensor"><small>Classes 7–8</small><h3>Robots in motion</h3><p>Program a robot to follow a line and change direction when a barrier appears.</p><details><summary>View syllabus</summary><ol><li>Arduino programming basics</li><li>Sensor readings and motor control</li><li>Building a line follower</li><li>Testing obstacle avoidance</li></ol><a href="https://wa.me/917392863010?text=Please%20share%20the%20classes%207-8%20syllabus">Ask about classes 7–8 <b aria-hidden="true"></b></a></details></article>
-<article><img src="chip.webp" alt="ESP32 development board"><small>Classes 9–10</small><h3>Connected devices</h3><p>Build a working prototype that shares sensor readings and acts on them.</p><details><summary>View syllabus</summary><ol><li>Advanced Arduino and ESP32 projects</li><li>Embedded systems</li><li>Internet of Things basics</li><li>Automation and prototype testing</li></ol><a href="https://wa.me/917392863010?text=Please%20share%20the%20classes%209-10%20syllabus">Ask about classes 9–10 <b aria-hidden="true"></b></a></details></article>
-</div></section>
+<small>Course guide</small><h2>Find a robotics course</h2>
+<p>Choose a class or compare all three project paths.</p>
+<div class="filters" role="group" aria-label="Filter by school class" hidden><button aria-pressed="true">All classes</button><button aria-pressed="false">Classes 5–6</button><button aria-pressed="false">Classes 7–8</button><button aria-pressed="false">Classes 9–10</button></div><div class="cards">
+<article><img src="bit.webp" alt="micro:bit displaying an LED heart"><div class="info"><small>Classes 5–6</small>
+<h3>First circuits with micro:bit</h3><p>Turn a button press into a pattern of lights using blocks of code.</p>
+<ul><li>Block coding</li><li>Buttons, sensors and LEDs</li></ul>
+<a class="action" href="microbit.html" aria-label="View First circuits with micro:bit syllabus">View syllabus →</a></div></article>
+<article><img src="car.webp" alt="Wheeled robot with an ultrasonic sensor"><div class="info"><small>Classes 7–8</small>
+<h3>Arduino robotics</h3><p>Program a robot to follow a line and change direction when a barrier appears.</p>
+<ul><li>Arduino programming</li><li>Sensors and motor control</li></ul>
+<a class="action" href="arduino.html" aria-label="View Arduino robotics syllabus">View syllabus →</a></div></article>
+<article><img src="chip.webp" alt="ESP32 development board"><div class="info"><small>Classes 9–10</small>
+<h3>Connected devices with ESP32</h3><p>Build a working prototype that shares sensor readings and acts on them.</p>
+<ul><li>Embedded programming</li><li>Arduino, ESP32 and IoT</li></ul>
+<a class="action" href="esp32.html" aria-label="View Connected devices with ESP32 syllabus">View syllabus →</a></div></article></div>
+<p class="note">These outlines reflect earlier NaadiX syllabi. <a href="#faq">Check what to ask before enrolling →</a></p>
+</section>
 <section id="research"><small>Reading for parents</small><h2>Why start with robotics?</h2>
 <a href="https://doi.org/10.1016/j.compedu.2020.103948"><small>Computers &amp; Education</small><div><h3>Can children learn to break a problem into steps?</h3><p>A research review examined how robotics activities develop computational thinking in young learners. Try asking your child which instruction they would test first when a robot turns the wrong way.</p></div></a>
 <a href="https://microbit.org/projects/make-it-code-it/step-counter/"><small>Micro:bit Foundation</small><div><h3>When does a shake count as a step?</h3><p>This activity turns a motion sensor into a pedometer. Comparing the display with a manual count gives children a reason to question the data.</p></div></a>
@@ -84,6 +96,12 @@
   </ol>
   <a href="https://www.linkedin.com/in/harshit-pandey-digital/">See Harshit’s Featured posts on LinkedIn <b aria-hidden="true"></b></a>
 </section>
+<section id="faq"><h2>Questions from parents</h2>
+<details><summary>Where should a first-time coder start?</summary><p>The micro:bit outline introduces coding with visual blocks. For older beginners, tell Harshit your child’s class and what they’ve tried so far so he can suggest a starting point.</p></details>
+<details><summary>How do the three courses differ?</summary><p>Micro:bit introduces circuits and inputs. Arduino connects code to moving parts. ESP32 adds networking so a device can share data and respond to it.</p></details>
+<details><summary>Should I buy a kit before joining?</summary><p>Wait for the current parts list. If you have a board at home, send Harshit its model name to check compatibility.</p></details>
+<details><summary>How can I check fees, timings and availability?</summary><p>Choose a course and select “Request current syllabus” to open WhatsApp. Include your preferred schedule and ask about the fee, kit costs and next start date.</p></details>
+</section>
 </main>
 <dialog aria-labelledby="workshop-title">
   <form method="dialog"><button aria-label="Close workshop">×</button></form>
@@ -91,5 +109,5 @@
   <div class="caption"><small></small><h3 id="workshop-title"></h3><p></p></div>
 </dialog>
 <footer>NaadiX　 /　 Robotics education</footer>
-<details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details>
+
 </html>
