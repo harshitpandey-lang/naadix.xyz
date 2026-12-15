@@ -177,3 +177,25 @@ html{scroll-padding-top:85px}
   .contact summary{font-size:13px;padding:8px 14px}
   html{scroll-padding-top:95px}
 }
+
+/* Course search */
+.directory #courses{padding-top:55px}
+.directory h1{font-size:clamp(38px,5vw,66px);letter-spacing:-.05em}
+.finder{display:flex;max-width:690px;margin:28px auto 18px;padding:6px;background:white;border-radius:13px;border:1px solid #aabbcf;box-shadow:0 5px 20px #1127440c}
+.finder:focus-within{outline:3px solid #aacaff;border-color:var(--blue)}
+.finder input{min-width:0;flex:1;border:0;outline:none;background:transparent;color:var(--ink);padding:0 14px;font:inherit;font-size:17px}
+.finder button,.results-bar button{width:auto;border-radius:8px;padding:0 24px;font:600 16px Arial;height:46px;background:var(--blue)}
+.finder button:hover,.action:hover{background:#1045aa}
+#courses .filters{margin:14px auto 30px}
+.results-bar:not([hidden]){display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;min-height:55px}
+.results-bar button{background:transparent;color:var(--blue);padding:0 4px;border:none;text-decoration:underline}
+#courses .cards{margin-top:14px}
+.empty{padding:36px 10px}
+.empty p{margin:auto}
+@media(max-width:760px){
+  .finder button{padding:0 12px;font-size:14px}
+  .finder input{padding:0 6px;font-size:16px}
+  .directory #courses{padding-top:34px}
+  .directory h1{line-height:1.08}
+}
+.results-bar button[hidden]{display:none}
