@@ -8,23 +8,46 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="robot.webp">
 <script defer src="contact.js"></script>
-<div class="notice">Hands-on robotics for classes 5–10 <a href="/#sessions">See our workshops →</a></div>
-<header><a href="/#">NaadiX</a><nav><a href="courses.html">Courses</a><a href="/#mentor">Mentor</a><a href="/#research">For parents</a><a href="/#faq">FAQs</a></nav><details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details></header>
-<main class="program">
+<link rel="stylesheet" href="catalogue.css">
+<script defer src="academy.js"></script>
+<body class="study" style="--tone:#d9e6ff">
+<header class="academy"><a href="/">NaadiX</a><a class="browse" href="courses.html">Explore</a>
+<form class="finder" role="search" action="courses.html">
+  <input type="search" name="q" aria-label="Search courses by name, topic or class" placeholder="What do you want to learn?" maxlength="100">
+  <button aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg></button>
+</form>
+<a class="teacher" href="/#mentor">Meet your mentor</a>
+<details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details></header>
+<main>
+<div class="intro">
 <section>
-<a href="courses.html">← All courses</a>
-<div class="overview"><div><small>Classes 9–10</small><h1>Connected devices with ESP32</h1><p>Build a working prototype that shares sensor readings and acts on them.</p>
-<a class="action" href="https://wa.me/917392863010?text=Please%20share%20the%20classes%209-10%20syllabus">Request current syllabus</a></div><img src="chip.webp" alt="ESP32 development board"></div>
-<div class="outline"><div><h2>Course outline</h2>
-<p>Based on an earlier NaadiX syllabus. Confirm the latest topics and equipment with Harshit before enrolling.</p>
+<a href="/">Home</a>　›　<a href="courses.html">Courses</a>　›　IoT
+<div class="lead"><div>
+<h1>Connected devices with ESP32</h1><p>Build a working prototype that shares sensor readings and acts on them.</p>
+<a class="by" href="#instructor"><img src="harshit.webp" alt="">Instructor　<u>Harshit Pandey</u></a>
+<a class="action" href="https://wa.me/917392863010?text=Please%20share%20the%20classes%209-10%20syllabus">Request current syllabus</a>
+</div><img src="chip.webp" alt="ESP32 development board"></div>
+<div class="facts">
+<div><strong>Classes 9–10</strong>School level</div><div><strong>4 modules</strong>Course outline</div>
+<div><strong>ESP32</strong>Main board</div><div><strong>IoT</strong>Subject</div>
+</div></section></div>
+<nav class="tabs" aria-label="Course sections"><a href="#about">About</a><a href="#modules">Modules</a><a href="#instructor">Instructor</a><a href="#related">Related courses</a></nav>
+<section class="content">
+<div>
+<div id="about"><h2>What you’ll learn</h2>
+<ul><li>Select the right inputs and outputs</li><li>Share sensor readings over a network</li><li>Test an automated response to a threshold</li></ul>
+<h3>Skills you’ll gain</h3><div class="tags"><span>Embedded systems</span><span>Networking</span><span>Automation</span></div></div>
+<div id="modules"><h2>Course modules</h2>
+<p>Based on an earlier NaadiX syllabus. Ask Harshit about the latest lessons and kit before enrolling.</p>
+<button class="expand">Expand all</button>
 <details><summary>01　Advanced Arduino and ESP32 projects</summary><p>Compare board features and choose the inputs and outputs needed for a prototype.</p></details>
 <details><summary>02　Embedded systems</summary><p>Organise a program into reading, decision and output steps.</p></details>
 <details><summary>03　Internet of Things basics</summary><p>Explore how a connected board shares a measurement with another device.</p></details>
 <details><summary>04　Automation and prototype testing</summary><p>Build and test an automatic response, then explain the design and its limits.</p></details>
-</div>
-<aside><small>Example project</small><h3>Automate a sensor-based device</h3><p>A connected prototype reports a measurement and responds when it crosses a chosen threshold. Test how it behaves on either side of that threshold.</p>
-<a href="/#mentor"><img src="harshit.webp" alt="">Meet Harshit Pandey →</a></aside></div>
-</section></main>
-<footer>NaadiX　 /　 Robotics education</footer>
-
-</html>
+</div></div>
+<aside><div class="project"><small>Example project</small><h3>Automate a sensor-based device</h3><p>A connected prototype reports a measurement and responds when it crosses a chosen threshold. Test how it behaves on either side of that threshold.</p></div>
+<div id="instructor"><h3>Your instructor</h3><a class="by" href="/#mentor"><img src="harshit.webp" alt="">Harshit Pandey</a>
+<p>NaadiX founder and robotics, coding and AI educator.</p><a href="/#sessions">View workshops →</a></div></aside>
+</section>
+<section id="related"><h2>Related courses</h2><div><a href="microbit.html" style="--tone:#fff0bb"><img src="bit.webp" alt="micro:bit displaying an LED heart">First circuits with micro:bit →</a><a href="arduino.html" style="--tone:#c6eee6"><img src="car.webp" alt="Wheeled robot with an ultrasonic sensor">Arduino robotics →</a></div></section>
+</main><footer>NaadiX　 /　 Robotics education</footer></body></html>

@@ -9,42 +9,62 @@
 <link rel="stylesheet" href="style.css">
 <script defer src="contact.js"></script>
 <script defer src="search.js"></script>
-<body class="directory">
-<div class="notice">Hands-on robotics for classes 5–10 <a href="/#sessions">See our workshops →</a></div>
-<header><a href="/#">NaadiX</a><nav><a href="courses.html">Courses</a><a href="/#mentor">Mentor</a><a href="/#research">For parents</a><a href="/#faq">FAQs</a></nav><details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details></header>
-<main>
-<section id="courses">
-<small>NaadiX course directory</small>
-<h1>What do you want to <em>build?</em></h1>
-<p>Search by project, board or school class.</p>
+<link rel="stylesheet" href="catalogue.css">
+<script defer src="academy.js"></script>
+<body class="explore">
+<header class="academy"><a href="/">NaadiX</a><a class="browse" href="courses.html">Explore</a>
 <form class="finder" role="search" action="courses.html">
-  <input type="search" name="q" aria-label="Search courses by name, topic or class" placeholder="Try Arduino or IoT" maxlength="100">
-  <button>Search</button>
+  <input type="search" name="q" aria-label="Search courses by name, topic or class" placeholder="What do you want to learn?" maxlength="100">
+  <button aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg></button>
 </form>
+<a class="teacher" href="/#mentor">Meet your mentor</a>
+<details class="contact"><summary>Contact　＋</summary><nav><a href="mailto:harshitpandey3519@gmail.com">Email <b aria-hidden="true"></b></a><a href="https://wa.me/917392863010">WhatsApp <b aria-hidden="true"></b></a><a href="https://www.linkedin.com/in/harshit-pandey-digital/">LinkedIn <b aria-hidden="true"></b></a></nav></details></header>
+<main><section class="library">
+<a href="/">Home</a>　›　Courses
+<h1>Explore robotics courses</h1>
+<div class="toolbar">
 <div class="filters" role="group" aria-label="Filter by school class" hidden><button aria-pressed="true">All classes</button><button aria-pressed="false">Classes 5–6</button><button aria-pressed="false">Classes 7–8</button><button aria-pressed="false">Classes 9–10</button></div>
-<div class="results-bar" hidden>
-  <strong role="status"></strong>
-  <button type="button" hidden>Clear filters</button>
+<select aria-label="Filter by subject" id="subject"><option value="">All subjects</option><option>Electronics</option><option>Robotics</option><option>IoT</option></select>
+<select aria-label="Sort courses" id="order"><option value="">Sort by class</option><option value="title">Title A–Z</option><option value="reverse">Higher classes first</option></select>
 </div>
-<div class="empty" hidden>
-  <h3>No courses match your search</h3>
-  <p>Try a different class or a broader topic like robotics.</p>
+<div class="results-bar" hidden><strong role="status"></strong><button hidden>Clear filters</button></div>
+<div class="empty" hidden><h3>No matching courses</h3><p>Try another class, remove a filter or search for sensors.</p></div>
+<div class="cards"><article data-class="5-6" data-topics="microbit micro bit led electronics beginner basic circuits light button block coding display" data-topic="Electronics" data-board="micro:bit" style="--tone:#fff0bb">
+<a class="tile" href="microbit.html">
+<img src="bit.webp" alt="micro:bit displaying an LED heart">
+<div class="by"><img src="harshit.webp" alt="">Harshit Pandey · NaadiX</div>
+<h3>First circuits with micro:bit</h3>
+<p><strong>Skills you’ll gain</strong> · Block coding, LED displays, sensor inputs</p>
+<div class="meta">Classes 5–6 · Electronics</div>
+</a>
+<label><input type="checkbox" value="microbit"> Compare</label>
+<template><a href="microbit.html">First circuits with micro:bit</a><p>Classes 5–6 · micro:bit</p><strong>Skills</strong><p>Block coding, LED displays, sensor inputs</p><strong>Project</strong><p>Light up a pixel heart</p><a href="microbit.html#modules">View modules →</a></template>
+</article>
+<article data-class="7-8" data-topics="arduino programming sensor robot motors obstacle avoidance line follower ultrasonic distance wheels" data-topic="Robotics" data-board="Arduino" style="--tone:#c6eee6">
+<a class="tile" href="arduino.html">
+<img src="car.webp" alt="Wheeled robot with an ultrasonic sensor">
+<div class="by"><img src="harshit.webp" alt="">Harshit Pandey · NaadiX</div>
+<h3>Arduino robotics</h3>
+<p><strong>Skills you’ll gain</strong> · Arduino programming, motor control, line following</p>
+<div class="meta">Classes 7–8 · Robotics</div>
+</a>
+<label><input type="checkbox" value="arduino"> Compare</label>
+<template><a href="arduino.html">Arduino robotics</a><p>Classes 7–8 · Arduino</p><strong>Skills</strong><p>Arduino programming, motor control, line following</p><strong>Project</strong><p>Follow a line and avoid obstacles</p><a href="arduino.html#modules">View modules →</a></template>
+</article>
+<article data-class="9-10" data-topics="sensor arduino esp32 esp 32 internet of things automation network connected devices prototyping advanced" data-topic="IoT" data-board="ESP32" style="--tone:#d9e6ff">
+<a class="tile" href="esp32.html">
+<img src="chip.webp" alt="ESP32 development board">
+<div class="by"><img src="harshit.webp" alt="">Harshit Pandey · NaadiX</div>
+<h3>Connected devices with ESP32</h3>
+<p><strong>Skills you’ll gain</strong> · Embedded systems, networking, automation</p>
+<div class="meta">Classes 9–10 · IoT</div>
+</a>
+<label><input type="checkbox" value="esp32"> Compare</label>
+<template><a href="esp32.html">Connected devices with ESP32</a><p>Classes 9–10 · ESP32</p><strong>Skills</strong><p>Embedded systems, networking, automation</p><strong>Project</strong><p>Automate a sensor-based device</p><a href="esp32.html#modules">View modules →</a></template>
+</article>
 </div>
-<div class="cards">
-<article data-class="5-6" data-topics="microbit micro bit led electronics beginner basic circuits light button block coding display"><img src="bit.webp" alt="micro:bit displaying an LED heart"><div class="info"><small>Classes 5–6</small>
-<h3>First circuits with micro:bit</h3><p>Turn a button press into a pattern of lights using blocks of code.</p>
-<ul><li>Block coding</li><li>Buttons, sensors and LEDs</li></ul>
-<a class="action" href="microbit.html" aria-label="View First circuits with micro:bit syllabus">View syllabus →</a></div></article>
-<article data-class="7-8" data-topics="arduino robot motors obstacle avoidance line follower ultrasonic distance wheels"><img src="car.webp" alt="Wheeled robot with an ultrasonic sensor"><div class="info"><small>Classes 7–8</small>
-<h3>Arduino robotics</h3><p>Program a robot to follow a line and change direction when a barrier appears.</p>
-<ul><li>Arduino programming</li><li>Sensors and motor control</li></ul>
-<a class="action" href="arduino.html" aria-label="View Arduino robotics syllabus">View syllabus →</a></div></article>
-<article data-class="9-10" data-topics="esp32 esp 32 internet of things automation network connected devices prototyping advanced"><img src="chip.webp" alt="ESP32 development board"><div class="info"><small>Classes 9–10</small>
-<h3>Connected devices with ESP32</h3><p>Build a working prototype that shares sensor readings and acts on them.</p>
-<ul><li>Embedded programming</li><li>Arduino, ESP32 and IoT</li></ul>
-<a class="action" href="esp32.html" aria-label="View Connected devices with ESP32 syllabus">View syllabus →</a></div></article></div>
-<p class="note">These outlines reflect earlier NaadiX syllabi. <a href="/#faq">Check what to ask before enrolling →</a></p>
-</section>
-</main>
-<footer>NaadiX　 /　 Robotics education</footer>
-</body></html>
+<p>These outlines reflect earlier NaadiX syllabi. <a href="/#faq">Read the enrolment FAQs →</a></p>
+</section></main>
+<div class="tray" hidden><button class="reset">Clear selection</button><button class="action" disabled>Compare</button></div>
+<dialog aria-label="Course comparison"><form method="dialog"><button aria-label="Close">×</button></form><h2>Compare courses</h2><div class="comparison"></div></dialog>
+<footer>NaadiX　 /　 Robotics education</footer></body></html>
